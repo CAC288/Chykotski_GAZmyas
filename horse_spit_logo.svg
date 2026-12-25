@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">Chykotski GAZmyas — конь на вертеле</title>
+  <desc id="desc">Плоский бордовый силуэт коня над горизонтальным вертелом</desc>
+  <rect width="640" height="220" rx="24" fill="#f8f2e9"/>
+  <g fill="none" stroke="#39221e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 135c-22-17-25-49-9-67 13-15 32-19 48-13l18-22 29 18-11 20c25 8 43 29 43 56v8"/>
+    <path d="M189 78l-8-30 27 17M204 72l19-30 8 38"/>
+    <path d="M223 128l-4 48M271 129l14 46M234 176h-25M285 175h-23"/>
+    <path d="M278 105c37-6 68-5 101 4 21 6 35 17 45 30"/>
+    <path d="M160 112c-27 4-49 14-64 31M96 143l-18 25M83 171h22"/>
+    <circle cx="235" cy="72" r="3" fill="#39221e" stroke="none"/>
+    <path d="M93 193h463" stroke="#a52332" stroke-width="8"/>
+    <path d="M124 181v24M518 181v24M78 193h508" stroke="#a52332" stroke-width="6"/>
+  </g>
+  <text x="318" y="75" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#a52332">Chykotski</text>
+  <text x="318" y="108" font-family="Arial,sans-serif" font-size="31" font-weight="800" fill="#39221e">GAZmyas</text>
+  <text x="318" y="137" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#39221e">МЯСОКОМБИНАТ · 2026</text>
+</svg>
